@@ -23,8 +23,8 @@
   },
   "skills": [
     {
-      "category": "Web Development",
-      "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "PHP 8 & PDO", "JSON"]
+      "category": "SKILL 1",
+      "items": ["skill1", "skill2"]
     },
     {
       "category": "Databases & Networking",
