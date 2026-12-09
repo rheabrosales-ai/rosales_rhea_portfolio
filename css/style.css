@@ -1,3 +1,8 @@
+/* =========================================================
+   JSON-Driven Portfolio — style.css
+   Layout: CSS Grid (sections/cards) + Flexbox (nav, tags, rows)
+   ========================================================= */
+
 /* ---------- Theme tokens ---------- */
 :root {
   --bg: #fbf8f3;
@@ -353,3 +358,4 @@ a:hover { color: var(--accent-strong); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation-duration: .01ms !important; }
 }
+
