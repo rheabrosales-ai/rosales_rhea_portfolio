@@ -1,1 +1,105 @@
+  {
+  "personalInfo": {
+    "fullName": "Rhea Bajao Rosales",
+    "firstName": "Rhea",
+    "title": "BSIT Student & Aspiring Web Developer",
+    "tagline": "I build simple, accessible websites and I'm learning something new every week.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Rhea Bajao Rosales smiling, wearing a school uniform",
+    "location": "Tinucoran, Las Nieves, Agusan Del Norte , Philippines",
+    "cta": {
+      "label": "View My Projects",
+      "link": "#projects"
+    },
+    "about": [
+      "Hi! I'm Rhea, a Bachelor of Science in Information Technology student. I first got into programming when I tried editing the HTML of a school website, and I've been hooked on building things for the web ever since.",
+      "Outside of class, I enjoy designing posters for school events, playing basketball, and watching coding tutorials. I like turning messy ideas into clean, easy-to-use pages.",
+      "My goal is to become a front-end developer who builds fast, accessible websites for local businesses and organizations in Mindanao."
+    ],
+    "interests": ["Web Design", "UI/UX", "Basketball", "Graphic Design"]
+  },
+  "socialLinks": [
+    {
+      "platform": "Email",
+      "label": "rheabrosales@email.com",
+      "url": "mailto:rheabrosales@email.com",
+      "icon": "email"
+    },
+    {
+      "platform": "GitHub",
+      "label": "github.com/rheabrosales",
+      "url": "https://github.com/jdelacruz",
+      "icon": "github"
+    },
+    {
+      "platform": "LinkedIn",
+      "label": "linkedin.com/in/rheabrosales",
+      "url": "https://www.linkedin.com/in/jdelacruz",
+      "icon": "linkedin"
+    },
+    {
+      "platform": "Facebook",
+      "label": "facebook.com/rheabrosales",
+      "url": "https://www.facebook.com/jdelacruz",
+      "icon": "facebook"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-End",
+      "items": ["HTML5", "CSS3", "JavaScript", "Responsive Design"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git & GitHub", "VS Code", "Chrome DevTools"]
+    },
+    {
+      "category": "Soft Skills",
+      "items": ["Teamwork", "Problem Solving", "Time Management", "Communication"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Your University / College",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2024 – Present",
+      "description": "Currently taking IT 110. Coursework includes web development, programming fundamentals, and database basics."
+    },
+    {
+      "institution": "Las Nieves National High School",
+      "program": "Senior High School – STEM Strand",
+      "years": "2022 – 2024",
+      "description": "Graduated with high honors. Joined the school's ICT club and helped design event materials."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Simple Calculator",
+      "description": "A class exercise calculator that handles basic arithmetic, keyboard input, and clears errors gracefully.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of a calculator app with a dark keypad and number display",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/jdelacruz"
+    },
+    {
+      "title": "To-Do List App",
+      "description": "A prototype task list where users can add, check off, and delete tasks. Tasks are saved in the browser using localStorage.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Screenshot of a to-do list with three tasks, one marked complete",
+      "technologies": ["HTML", "CSS", "JavaScript", "localStorage"],
+      "link": "https://github.com/jdelacruz"
+    },
+    {
+      "title": "Barangay Event Landing Page",
+      "description": "A responsive one-page site made for a class activity announcing a community clean-up drive, built with Flexbox and Grid.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Screenshot of a green landing page announcing a community clean-up event",
+      "technologies": ["HTML", "CSS", "Responsive Design"],
+      "link": "https://github.com/jdelacruz"
+    }
+  ],
+  "footer": {
+    "text": "Designed and built by Rhea Bajao Rosales for IT 110."
+  }
+}
 
