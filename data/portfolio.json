@@ -1,93 +1,89 @@
 {
   "personalInfo": {
+    "firstName": "Rhea",
     "fullName": "RHEA BAJAO ROSALES",
-    "role": "BSIT Student",
+    "title": "BSIT Student",
     "tagline": "Building responsive web applications, structured databases, and user-centered digital experiences.",
     "profileImage": "images/profile.jpg",
-    "profileAlt": "Portrait of Rhea Bajao Rosales",
-    "ctaText": "Explore Projects",
-    "ctaLink": "#projects",
-    "about": [
-      "I am a Bachelor of Science in Information Technology student at Caraga State University Main Campus with a strong interest in front-end development, database management, and modern web technologies.",
-      "I enjoy turning ideas into functional, accessible digital solutions—combining clean UI design, structured back-end logic, and collaborative problem-solving."
-    ],
-    "email": "rhearozales@gmail.com",
-    "location": "Butuan City, Agusan del Norte, Philippines",
-    "copyright": "© 2026 Rhea Bajao Rosales. All rights reserved."
-  },
-  "socialLinks": [
-    {
-      "platform": "GitHub",
-      "url": "https://github.com/rhearozales"
+    "profileAlt": "Photo of Rhea Bajao Rosales",
+    "cta": {
+      "label": "Explore Projects",
+      "link": "#projects"
     },
-    {
-      "platform": "Live Portfolio",
-      "url": "https://rhearozales.github.io/rosales-rhea-portfolio/"
-    }
-  ],
+    "about": [
+      "I am a Bachelor of Science in Information Technology student at Caraga State University Main Campus with an interest in front-end development, database systems, and web technologies.",
+      "I enjoy creating clean, accessible interfaces and organized back-end workflows for academic and personal projects."
+    ],
+    "interests": [
+      "Web Development",
+      "Database Design",
+      "UI/UX",
+      "Networking"
+    ]
+  },
   "skills": [
     {
       "category": "Web Development",
-      "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "PHP 8 & PDO", "REST APIs", "JSON"]
+      "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "PHP 8 & PDO", "JSON"]
     },
     {
       "category": "Databases & Networking",
-      "items": ["PostgreSQL", "MySQL", "Cisco Packet Tracer", "Static & OSPF Routing", "VLANs & DHCP"]
-    },
-    {
-      "category": "Design & UI",
-      "items": ["Responsive Web Design", "Wireframing", "UI/UX Principles"]
+      "items": ["PostgreSQL", "MySQL", "Cisco Packet Tracer", "Routing & VLANs"]
     },
     {
       "category": "Tools & Workflow",
-      "items": ["Git & GitHub", "VS Code", "DataGrip", "pgAdmin 4"]
+      "items": ["Git & GitHub", "VS Code", "pgAdmin 4"]
     }
   ],
   "projects": [
     {
       "title": "Dynamic Personal Portfolio Website",
-      "category": "Web Development",
-      "year": "2026",
-      "description": "A responsive, data-driven portfolio built with semantic HTML, custom CSS variables, and asynchronous JavaScript fetching structured JSON content.",
-      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON", "GitHub Pages"],
+      "description": "A responsive portfolio website powered by HTML, CSS, and JavaScript fetching structured JSON data.",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
       "image": "images/project-portfolio.jpg",
       "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
-      "liveUrl": "https://rhearozales.github.io/rosales-rhea-portfolio/",
-      "repoUrl": "https://github.com/rhearozales/rosales-rhea-portfolio"
+      "link": "#"
     },
     {
-      "title": "Student Records PHP CRUD API & Viewer",
-      "category": "Web Development",
-      "year": "2026",
-      "description": "A full CRUD web application powered by PHP PDO and PostgreSQL/MySQL with a responsive front-end interface for managing academic records.",
-      "technologies": ["PHP", "PDO", "PostgreSQL", "JavaScript", "REST API"],
+      "title": "Student Records PHP CRUD Viewer",
+      "description": "Web application built with PHP PDO and relational databases to manage and view student records.",
+      "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
       "image": "images/project-crud.jpg",
-      "imageAlt": "Student Records Viewer web interface",
-      "liveUrl": "#",
-      "repoUrl": "https://github.com/rhearozales"
+      "imageAlt": "Student Records CRUD Viewer interface",
+      "link": "#"
     },
     {
-      "title": "Enterprise Campus Network Simulation",
-      "category": "Networking",
-      "year": "2026",
-      "description": "Multi-router network topology engineered in Cisco Packet Tracer featuring inter-VLAN routing, OSPF dynamic routing, and centralized DHCP relay.",
-      "technologies": ["Cisco Packet Tracer", "OSPF", "VLAN", "Router-on-a-Stick", "DHCP"],
+      "title": "Campus Network Topology Simulation",
+      "description": "Simulated network topology in Cisco Packet Tracer covering VLANs, routing, and IP addressing.",
+      "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
       "image": "images/project-network.jpg",
-      "imageAlt": "Cisco Packet Tracer network topology diagram",
-      "liveUrl": "#",
-      "repoUrl": "https://github.com/rhearozales"
+      "imageAlt": "Cisco Packet Tracer network diagram",
+      "link": "#"
     }
   ],
   "education": [
     {
-      "degree": "Bachelor of Science in Information Technology",
       "institution": "Caraga State University - Main Campus",
-      "location": "Ampayon, Butuan City",
-      "period": "2025 – Present",
-      "highlights": [
-        "Coursework in Web & API Development (IT 110), Computer Networking (IT 105), and Database Management Systems.",
-        "Active contributor to collaborative software engineering labs and group projects."
-      ]
+      "years": "2025 – Present",
+      "program": "Bachelor of Science in Information Technology",
+      "description": "Coursework in web development, database management systems, and computer networking in Butuan City."
     }
-  ]
+  ],
+  "socialLinks": [
+    {
+      "platform": "Email",
+      "label": "rhearozales@gmail.com",
+      "url": "mailto:rhearozales@gmail.com",
+      "icon": "email"
+    },
+    {
+      "platform": "GitHub",
+      "label": "github.com/rhearozales",
+      "url": "https://github.com/rhearozales",
+      "icon": "github"
+    }
+  ],
+  "footer": {
+    "text": "Portfolio of Rhea Bajao Rosales"
+  }
 }
