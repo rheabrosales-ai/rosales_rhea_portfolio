@@ -7,115 +7,115 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Primary Navigation">
-      <a href="#home" class="brand" id="nav-brand">Rhea Bajao Rosales</a>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Primary Navigation">
+    <a href="#home" class="brand" id="nav-brand">Rhea Rosales</a>
 
-      <button
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-expanded="false"
-        aria-controls="nav-links"
-        aria-label="Toggle navigation menu"
-      >
-        Menu
-      </button>
+    <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            aria-label="Toggle navigation menu"
+    >
+      Menu
+    </button>
 
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li>
-          <button type="button" class="theme-toggle" id="theme-toggle">
-            Light Mode
-          </button>
-        </li>
-      </ul>
-    </nav>
-  </header>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button type="button" class="theme-toggle" id="theme-toggle">
+          Light Mode
+        </button>
+      </li>
+    </ul>
+  </nav>
+</header>
 
-  <main id="main-content">
-    <div id="status-banner" class="container status-message" role="status">
-      Loading portfolio data...
-    </div>
+<main id="main-content">
+  <div id="status-banner" class="container status-message" role="status">
+    Loading portfolio data...
+  </div>
 
-    <section id="home" class="hero section container hidden">
-      <div class="hero-content">
-        <p class="hero-role" id="hero-role"></p>
-        <h1 id="hero-name"></h1>
-        <p class="hero-tagline" id="hero-tagline"></p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary" id="hero-cta">Explore Projects</a>
-          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-        </div>
+  <section id="home" class="hero section container hidden">
+    <div class="hero-content">
+      <p class="hero-role" id="hero-role"></p>
+      <h1 id="hero-name"></h1>
+      <p class="hero-tagline" id="hero-tagline"></p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="hero-cta">Explore Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
       </div>
-      <div class="hero-media">
-        <img
-          id="profile-image"
-          src="images/profile.jpg"
-          alt="Portrait of Rhea Bajao Rosales"
-          onerror="this.style.display='none'"
+    </div>
+    <div class="hero-media">
+      <img
+              id="profile-image"
+              src="images/profile.jpg"
+              alt="Portrait of Rhea Bajao Rosales"
+              onerror="this.style.display='none'"
+      />
+    </div>
+  </section>
+
+  <section id="about" class="section container hidden">
+    <h2 class="section-title">About Me</h2>
+    <div id="about-content" class="about-text"></div>
+  </section>
+
+  <section id="skills" class="section container hidden">
+    <h2 class="section-title">Skills &amp; Tools</h2>
+    <div id="skills-grid" class="grid skills-grid"></div>
+  </section>
+
+  <section id="projects" class="section container hidden">
+    <div class="section-header">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="project-controls">
+        <input
+                type="search"
+                id="project-search"
+                class="search-input"
+                placeholder="Search projects or tech..."
+                aria-label="Search projects"
         />
+        <div id="category-filters" class="filter-group" role="group" aria-label="Filter projects by category"></div>
       </div>
-    </section>
-
-    <section id="about" class="section container hidden">
-      <h2 class="section-title">About Me</h2>
-      <div id="about-content" class="about-text"></div>
-    </section>
-
-    <section id="skills" class="section container hidden">
-      <h2 class="section-title">Skills &amp; Tools</h2>
-      <div id="skills-grid" class="grid skills-grid"></div>
-    </section>
-
-    <section id="projects" class="section container hidden">
-      <div class="section-header">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="project-controls">
-          <input
-            type="search"
-            id="project-search"
-            class="search-input"
-            placeholder="Search projects or tech..."
-            aria-label="Search projects"
-          />
-          <div id="category-filters" class="filter-group" role="group" aria-label="Filter projects by category"></div>
-        </div>
-      </div>
-      <div id="projects-grid" class="grid projects-grid"></div>
-    </section>
-
-    <section id="education" class="section container hidden">
-      <h2 class="section-title">Education</h2>
-      <div id="education-list" class="education-list"></div>
-    </section>
-
-    <section id="contact" class="section container hidden">
-      <h2 class="section-title">Contact</h2>
-      <div class="contact-card">
-        <p id="contact-location"></p>
-        <p>
-          Email:
-          <a id="contact-email" href="#"></a>
-        </p>
-        <div id="social-links" class="social-links"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p id="footer-copyright"></p>
-      <button type="button" id="back-to-top" class="btn btn-secondary">
-        Back to Top ↑
-      </button>
     </div>
-  </footer>
+    <div id="projects-grid" class="grid projects-grid"></div>
+  </section>
 
-  <script src="js/script.js"></script>
+  <section id="education" class="section container hidden">
+    <h2 class="section-title">Education</h2>
+    <div id="education-list" class="education-list"></div>
+  </section>
+
+  <section id="contact" class="section container hidden">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-card">
+      <p id="contact-location"></p>
+      <p>
+        Email:
+        <a id="contact-email" href="#"></a>
+      </p>
+      <div id="social-links" class="social-links"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p id="footer-copyright"></p>
+    <button type="button" id="back-to-top" class="btn btn-secondary">
+      Back to Top ↑
+    </button>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>
