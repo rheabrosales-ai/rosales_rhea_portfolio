@@ -18,7 +18,7 @@
   "socialLinks": [
     {
       "platform": "GitHub",
-      "url": "https://github.com/mikepacres"
+      "url": "https://rheabrosales-ai.github.io/rosales_rhea_portfolio/"
     },
     {
       "platform": "Live Portfolio",
@@ -27,20 +27,20 @@
   ],
   "skills": [
     {
+      "category": "Soft Skills",
+      "items": ["Communication", "Teamwork", "Problem-Solving"]
+    },
+    {
+      "category": "Personal Interests & Talentas",
+      "items": ["Photo Editing", "Gaming", "Learning new technologies"]
+    },
+    {
+      "category": "Tools & Platforms",
+      "items": ["Git", "GitHub"], "VS Code"]
+    },
+    {
       "category": "Web Development",
-      "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "PHP 8 & PDO", "REST APIs", "JSON"]
-    },
-    {
-      "category": "Databases & Networking",
-      "items": ["PostgreSQL", "MySQL", "Cisco Packet Tracer", "Static & OSPF Routing", "VLANs & DHCP"]
-    },
-    {
-      "category": "Visual Arts",
-      "items": ["Charcoal Portraiture"]
-    },
-    {
-      "category": "Tools & Workflow",
-      "items": ["Git & GitHub", "JetBrains WebStorm", "DataGrip", "pgAdmin 4"]
+      "items": ["CSS3", "HTML", "JSON", "JAVA SCRIPT"]
     }
   ],
   "projects": [
