@@ -1,105 +1,93 @@
-  {
+{
   "personalInfo": {
-    "fullName": "Rhea Bajao Rosales",
-    "firstName": "Rhea",
-    "title": "BSIT Student & Aspiring Web Developer",
-    "tagline": "I build simple, accessible websites and I'm learning something new every week.",
+    "fullName": "RHEA BAJAO ROSALES",
+    "role": "BSIT Student",
+    "tagline": "Building responsive web applications, structured databases, and user-centered digital experiences.",
     "profileImage": "images/profile.jpg",
-    "profileAlt": "Portrait of Rhea Bajao Rosales smiling, wearing a school uniform",
-    "location": "Tinucoran, Las Nieves, Agusan Del Norte , Philippines",
-    "cta": {
-      "label": "View My Projects",
-      "link": "#projects"
-    },
+    "profileAlt": "Portrait of Rhea Bajao Rosales",
+    "ctaText": "Explore Projects",
+    "ctaLink": "#projects",
     "about": [
-      "Hi! I'm Rhea, a Bachelor of Science in Information Technology student. I first got into programming when I tried editing the HTML of a school website, and I've been hooked on building things for the web ever since.",
-      "Outside of class, I enjoy designing posters for school events, playing basketball, and watching coding tutorials. I like turning messy ideas into clean, easy-to-use pages.",
-      "My goal is to become a front-end developer who builds fast, accessible websites for local businesses and organizations in Mindanao."
+      "I am a Bachelor of Science in Information Technology student at Caraga State University Main Campus with a strong interest in front-end development, database management, and modern web technologies.",
+      "I enjoy turning ideas into functional, accessible digital solutions—combining clean UI design, structured back-end logic, and collaborative problem-solving."
     ],
-    "interests": ["Web Design", "UI/UX", "Basketball", "Graphic Design"]
+    "email": "rhearozales@gmail.com",
+    "location": "Butuan City, Agusan del Norte, Philippines",
+    "copyright": "© 2026 Rhea Bajao Rosales. All rights reserved."
   },
   "socialLinks": [
     {
-      "platform": "Email",
-      "label": "rheabrosales@email.com",
-      "url": "mailto:rheabrosales@email.com",
-      "icon": "email"
-    },
-    {
       "platform": "GitHub",
-      "label": "github.com/rheabrosales",
-      "url": "https://rheabrosales-ai.github.io/rosales_rhea_portfolio/",
-      "icon": "github"
+      "url": "https://github.com/rhearozales"
     },
     {
-      "platform": "LinkedIn",
-      "label": "linkedin.com/in/rheabrosales",
-      "url": "https://rheabrosales-ai.github.io/rosales_rhea_portfolio/",
-      "icon": "linkedin"
-    },
-    {
-      "platform": "Facebook",
-      "label": "facebook.com/rheabrosales",
-      "url": "https://www.facebook.com/jdelacruz",
-      "icon": "facebook"
+      "platform": "Live Portfolio",
+      "url": "https://rhearozales.github.io/rosales-rhea-portfolio/"
     }
   ],
   "skills": [
     {
-      "category": "Front-End",
-      "items": ["HTML5", "CSS3", "JavaScript", "Responsive Design"]
+      "category": "Web Development",
+      "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "PHP 8 & PDO", "REST APIs", "JSON"]
     },
     {
-      "category": "Tools",
-      "items": ["Git & GitHub", "VS Code", "Chrome DevTools"]
+      "category": "Databases & Networking",
+      "items": ["PostgreSQL", "MySQL", "Cisco Packet Tracer", "Static & OSPF Routing", "VLANs & DHCP"]
     },
     {
-      "category": "Soft Skills",
-      "items": ["Teamwork", "Problem Solving", "Time Management", "Communication"]
-    }
-  ],
-  "education": [
-    {
-      "institution": "Your University / College",
-      "program": "Bachelor of Science in Information Technology",
-      "years": "2024 – Present",
-      "description": "Currently taking IT 110. Coursework includes web development, programming fundamentals, and database basics."
+      "category": "Design & UI",
+      "items": ["Responsive Web Design", "Wireframing", "UI/UX Principles"]
     },
     {
-      "institution": "Las Nieves National High School",
-      "program": "Senior High School – STEM Strand",
-      "years": "2022 – 2024",
-      "description": "Graduated with high honors. Joined the school's ICT club and helped design event materials."
+      "category": "Tools & Workflow",
+      "items": ["Git & GitHub", "VS Code", "DataGrip", "pgAdmin 4"]
     }
   ],
   "projects": [
     {
-      "title": "Simple Calculator",
-      "description": "A class exercise calculator that handles basic arithmetic, keyboard input, and clears errors gracefully.",
-      "image": "images/project1.jpg",
-      "imageAlt": "Screenshot of a calculator app with a dark keypad and number display",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "link": "https://github.com/jdelacruz"
+      "title": "Dynamic Personal Portfolio Website",
+      "category": "Web Development",
+      "year": "2026",
+      "description": "A responsive, data-driven portfolio built with semantic HTML, custom CSS variables, and asynchronous JavaScript fetching structured JSON content.",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON", "GitHub Pages"],
+      "image": "images/project-portfolio.jpg",
+      "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
+      "liveUrl": "https://rhearozales.github.io/rosales-rhea-portfolio/",
+      "repoUrl": "https://github.com/rhearozales/rosales-rhea-portfolio"
     },
     {
-      "title": "To-Do List App",
-      "description": "A prototype task list where users can add, check off, and delete tasks. Tasks are saved in the browser using localStorage.",
-      "image": "images/project2.jpg",
-      "imageAlt": "Screenshot of a to-do list with three tasks, one marked complete",
-      "technologies": ["HTML", "CSS", "JavaScript", "localStorage"],
-      "link": "https://github.com/jdelacruz"
+      "title": "Student Records PHP CRUD API & Viewer",
+      "category": "Web Development",
+      "year": "2026",
+      "description": "A full CRUD web application powered by PHP PDO and PostgreSQL/MySQL with a responsive front-end interface for managing academic records.",
+      "technologies": ["PHP", "PDO", "PostgreSQL", "JavaScript", "REST API"],
+      "image": "images/project-crud.jpg",
+      "imageAlt": "Student Records Viewer web interface",
+      "liveUrl": "#",
+      "repoUrl": "https://github.com/rhearozales"
     },
     {
-      "title": "Barangay Event Landing Page",
-      "description": "A responsive one-page site made for a class activity announcing a community clean-up drive, built with Flexbox and Grid.",
-      "image": "images/project3.jpg",
-      "imageAlt": "Screenshot of a green landing page announcing a community clean-up event",
-      "technologies": ["HTML", "CSS", "Responsive Design"],
-      "link": "https://github.com/jdelacruz"
+      "title": "Enterprise Campus Network Simulation",
+      "category": "Networking",
+      "year": "2026",
+      "description": "Multi-router network topology engineered in Cisco Packet Tracer featuring inter-VLAN routing, OSPF dynamic routing, and centralized DHCP relay.",
+      "technologies": ["Cisco Packet Tracer", "OSPF", "VLAN", "Router-on-a-Stick", "DHCP"],
+      "image": "images/project-network.jpg",
+      "imageAlt": "Cisco Packet Tracer network topology diagram",
+      "liveUrl": "#",
+      "repoUrl": "https://github.com/rhearozales"
     }
   ],
-  "footer": {
-    "text": "Designed and built by Rhea Bajao Rosales for IT 110."
-  }
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "institution": "Caraga State University - Main Campus",
+      "location": "Ampayon, Butuan City",
+      "period": "2025 – Present",
+      "highlights": [
+        "Coursework in Web & API Development (IT 110), Computer Networking (IT 105), and Database Management Systems.",
+        "Active contributor to collaborative software engineering labs and group projects."
+      ]
+    }
+  ]
 }
-
