@@ -40,7 +40,7 @@
       "title": "Dynamic Personal Portfolio Website",
       "description": "A responsive portfolio website powered by HTML, CSS, and JavaScript fetching structured JSON data.",
       "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
-      "image": "images/project-portfolio.jpg",
+      "image": "images/project1.jpg",
       "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
       "link": "#"
     },
@@ -48,7 +48,7 @@
       "title": "Student Records PHP CRUD Viewer",
       "description": "Web application built with PHP PDO and relational databases to manage and view student records.",
       "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
-      "image": "images/project-crud.jpg",
+      "image": "images2.jpg",
       "imageAlt": "Student Records CRUD Viewer interface",
       "link": "#"
     },
@@ -56,7 +56,7 @@
       "title": "Campus Network Topology Simulation",
       "description": "Simulated network topology in Cisco Packet Tracer covering VLANs, routing, and IP addressing.",
       "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
-      "image": "images/project-network.jpg",
+      "image": "images3.jpg",
       "imageAlt": "Cisco Packet Tracer network diagram",
       "link": "#"
     }
