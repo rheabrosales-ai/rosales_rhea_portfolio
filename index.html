@@ -9,112 +9,124 @@
 <body>
 <header class="site-header">
   <nav class="navbar container" aria-label="Primary Navigation">
-    <a href="#home" class="brand" id="nav-brand">Rhea Rosales</a>
+    <a href="#home" class="brand" id="brand">Rhea</a>
 
     <button
+            type="button"
             class="menu-toggle"
-            id="menu-toggle"
+            id="menuToggle"
             aria-expanded="false"
-            aria-controls="nav-links"
-            aria-label="Toggle navigation menu"
+            aria-controls="navLinks"
+            aria-label="Open menu"
     >
       Menu
     </button>
 
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
       <li>
-        <button type="button" class="theme-toggle" id="theme-toggle">
-          Light Mode
+        <button
+                type="button"
+                class="theme-toggle"
+                id="themeToggle"
+                aria-label="Switch to dark mode"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
         </button>
       </li>
     </ul>
   </nav>
 </header>
 
-<main id="main-content">
-  <div id="status-banner" class="container status-message" role="status">
-    Loading portfolio data...
-  </div>
+<div id="loadingState" class="container status-message" role="status">
+  Loading portfolio data...
+</div>
 
-  <section id="home" class="hero section container hidden">
+<div id="errorState" class="container status-message error" role="alert" hidden>
+  <p id="errorMessage"></p>
+  <button type="button" class="btn" id="retryBtn">Retry</button>
+</div>
+
+<main id="main" hidden>
+  <section id="home" class="hero section container">
     <div class="hero-content">
-      <p class="hero-role" id="hero-role"></p>
-      <h1 id="hero-name"></h1>
-      <p class="hero-tagline" id="hero-tagline"></p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary" id="hero-cta">Explore Projects</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-      </div>
+      <p class="hero-greeting" id="heroGreeting"></p>
+      <h1 id="heroName"></h1>
+      <p class="hero-role" id="heroTitle"></p>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-actions" id="heroActions"></div>
     </div>
     <div class="hero-media">
       <img
-              id="profile-image"
+              id="profileImage"
               src="images/profile.jpg"
-              alt="Portrait of Rhea Bajao Rosales"
+              alt="Photo of Rhea Bajao Rosales"
               onerror="this.style.display='none'"
       />
     </div>
   </section>
 
-  <section id="about" class="section container hidden">
+  <section id="about" class="section container">
     <h2 class="section-title">About Me</h2>
-    <div id="about-content" class="about-text"></div>
+    <div id="aboutText" class="about-text"></div>
+    <ul id="interestList" class="tag-list" aria-label="Interests"></ul>
   </section>
 
-  <section id="skills" class="section container hidden">
+  <section id="skills" class="section container">
     <h2 class="section-title">Skills &amp; Tools</h2>
-    <div id="skills-grid" class="grid skills-grid"></div>
+    <div id="skillsContainer" class="grid skills-grid"></div>
   </section>
 
-  <section id="projects" class="section container hidden">
+  <section id="projects" class="section container">
     <div class="section-header">
       <h2 class="section-title">Featured Projects</h2>
       <div class="project-controls">
         <input
                 type="search"
-                id="project-search"
+                id="projectSearch"
                 class="search-input"
                 placeholder="Search projects or tech..."
                 aria-label="Search projects"
         />
-        <div id="category-filters" class="filter-group" role="group" aria-label="Filter projects by category"></div>
+        <div
+                id="projectFilters"
+                class="filter-group"
+                role="group"
+                aria-label="Filter projects by technology"
+        ></div>
       </div>
     </div>
-    <div id="projects-grid" class="grid projects-grid"></div>
+    <p id="projectCount" class="muted"></p>
+    <div id="projectsContainer" class="grid projects-grid"></div>
   </section>
 
-  <section id="education" class="section container hidden">
+  <section id="education" class="section container">
     <h2 class="section-title">Education</h2>
-    <div id="education-list" class="education-list"></div>
+    <ul id="educationContainer" class="timeline"></ul>
   </section>
 
-  <section id="contact" class="section container hidden">
+  <section id="contact" class="section container">
     <h2 class="section-title">Contact</h2>
-    <div class="contact-card">
-      <p id="contact-location"></p>
-      <p>
-        Email:
-        <a id="contact-email" href="#"></a>
-      </p>
-      <div id="social-links" class="social-links"></div>
-    </div>
+    <ul id="contactContainer" class="contact-list"></ul>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p id="footer-copyright"></p>
-    <button type="button" id="back-to-top" class="btn btn-secondary">
+    <p id="footerText"></p>
+    <p id="copyright"></p>
+    <button type="button" class="btn btn-outline" id="backToTop" hidden>
       Back to Top ↑
     </button>
   </div>
 </footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script src="js/script.js"></script>
 </body>
