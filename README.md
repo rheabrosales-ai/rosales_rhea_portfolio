@@ -3,8 +3,9 @@
 **Author:** Rhea Bajao Rosales — Section: AIRBR1
 **Course:** IT 110 – Final Project
 
-- **Repository:** https://github.com/USERNAME/lastname-firstname-portfolio
-- **Live Site:** https://USERNAME.github.io/lastname-firstname-portfolio/
+- **Repository:** https://rheabrosales-ai.github.io/rosales_rhea_portfolio/
+ 
+- **Live Site:** https://rheabrosales-ai.github.io/rosales_rhea_portfolio/
 
 ## Description
 
