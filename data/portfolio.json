@@ -72,14 +72,14 @@
   "socialLinks": [
     {
       "platform": "Email",
-      "label": "rhearozales@gmail.com",
-      "url": "mailto:rhearozales@gmail.com",
+      "label": "rheabrosales@gmail.com",
+      "url": "mailto:rheabrosales@gmail.com",
       "icon": "email"
     },
     {
       "platform": "GitHub",
-      "label": "github.com/rhearozales",
-      "url": "https://github.com/rhearozales",
+      "label": "github.com/rheabrosales",
+      "url": "https://github.com/rheabrosales",
       "icon": "github"
     }
   ],
