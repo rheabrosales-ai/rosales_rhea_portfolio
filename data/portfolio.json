@@ -63,6 +63,12 @@
   ],
   "education": [
     {
+      "institution": "Las Nieves National High School",
+      "years": "2022 – Present",
+      "program": "Science Technology Engineering Mathematics",
+      "description": "It encourages students to explore how things work, create innovative solutions, use technology, conduct experiments, and understand mathematical concepts that can be applied in real-life situations."
+    },
+    {
       "institution": "Caraga State University - Main Campus",
       "years": "2025 – Present",
       "program": "Bachelor of Science in Information Technology",
