@@ -3,7 +3,7 @@
 **Author:** Rhea Bajao Rosales — Section: AIRBR1
 **Course:** IT 110 – Final Project
 
-- **Repository:** https://rheabrosales-ai.github.io/rosales_rhea_portfolio/
+- **Repository:** https://github.com/rheabrosales-ai/rosales_rhea_portfolio.git
  
 - **Live Site:** https://rheabrosales-ai.github.io/rosales_rhea_portfolio/
 
