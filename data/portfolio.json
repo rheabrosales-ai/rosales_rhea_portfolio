@@ -37,8 +37,8 @@
   ],
   "projects": [
     {
-      "title": "Dynamic Personal Portfolio Website",
-      "description": "A responsive portfolio website powered by HTML, CSS, and JavaScript fetching structured JSON data.",
+      "title": "CALCULATOR",
+      "description": "A beginner-friendly calculator built with HTML, CSS, and JavaScript that handles basic arithmetic operations with a clean, easy-to-use interface.",
       "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
       "image": "images/project1.jpg",
       "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
@@ -46,17 +46,17 @@
     },
     {
       "title": "Student Records PHP CRUD Viewer",
-      "description": "Web application built with PHP PDO and relational databases to manage and view student records.",
+      "description": "A JavaScript-powered student record management tool for adding, viewing, searching, and organizing student information in a structured layout.",
       "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
-      "image": "images2.jpg",
+      "image": "images/project2.jpg",
       "imageAlt": "Student Records CRUD Viewer interface",
       "link": "#"
     },
     {
       "title": "Campus Network Topology Simulation",
-      "description": "Simulated network topology in Cisco Packet Tracer covering VLANs, routing, and IP addressing.",
+      "description": "A responsive, JSON-driven personal portfolio built with HTML, CSS, and JavaScript featuring dynamic content rendering, search and filter controls, and dark/light mode support.",
       "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
-      "image": "images3.jpg",
+      "image": "images/project3.jpg",
       "imageAlt": "Cisco Packet Tracer network diagram",
       "link": "#"
     }
