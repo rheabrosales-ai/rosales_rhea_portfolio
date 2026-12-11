@@ -23,8 +23,8 @@
   },
   "skills": [
     {
-      "category": "SKILL 1",
-      "items": ["skill1", "skill2"]
+      "category": "Web Development",
+      "items": ["HTML", "CSS", "JavaScript"]
     },
     {
       "category": "Databases & Networking",
