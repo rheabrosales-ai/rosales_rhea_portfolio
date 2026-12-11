@@ -69,6 +69,12 @@
       "description": "It encourages students to explore how things work, create innovative solutions, use technology, conduct experiments, and understand mathematical concepts that can be applied in real-life situations."
     },
     {
+      "institution": "Las Nieves Elementary School",
+      "years": "2013 – 2019",
+      "program": "Elementary Education",
+      "description": "Completed elementary education."
+    },
+    {
       "institution": "Caraga State University - Main Campus",
       "years": "2025 – Present",
       "program": "Bachelor of Science in Information Technology",
@@ -82,9 +88,16 @@
       "url": "mailto:rheabrosales@gmail.com",
       "icon": "email"
     },
-    {
+     {
+      "platform": "Facebook",
+      "label": "Rhea Rosales",
+      "url": "https://www.facebook.com/profile.php?id=61587441736679",
+      "icon": "Facebook"
+    },
+    
+     {
       "platform": "GitHub",
-      "label": "",
+      "label": "https://github.com/rheabrosales",
       "url": "https://github.com/rheabrosales",
       "icon": "github"
     }
