@@ -39,7 +39,7 @@
     {
       "title": "CALCULATOR",
       "description": "A beginner-friendly calculator built with HTML, CSS, and JavaScript that handles basic arithmetic operations with a clean, easy-to-use interface.",
-      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project1.jpg",
       "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
       "link": "#"
@@ -47,7 +47,7 @@
     {
       "title": "TO DO LIST APPS",
       "description": "A responsive task-management web app that allows users to add, check off, and organize their daily tasks to stay productive.",
-      "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project2.jpg",
       "imageAlt": "Student Records CRUD Viewer interface",
       "link": "#"
@@ -55,7 +55,7 @@
     {
       "title": "EVENT LANDING PAGE",
       "description": "A visually engaging, mobile-friendly webpage designed to showcase event details, highlight speakers or schedules, and drive attendee registrations.",
-      "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
+      "technologies":  ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project3.jpg",
       "imageAlt": "Cisco Packet Tracer network diagram",
       "link": "#"
