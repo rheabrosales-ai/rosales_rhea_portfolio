@@ -45,7 +45,7 @@
       "link": "#"
     },
     {
-      "title": "Student Records PHP CRUD Viewer",
+      "title": "TO DO LIST APPS",
       "description": "A JavaScript-powered student record management tool for adding, viewing, searching, and organizing student information in a structured layout.",
       "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
       "image": "images/project2.jpg",
@@ -53,7 +53,7 @@
       "link": "#"
     },
     {
-      "title": "Campus Network Topology Simulation",
+      "title": "",
       "description": "A responsive, JSON-driven personal portfolio built with HTML, CSS, and JavaScript featuring dynamic content rendering, search and filter controls, and dark/light mode support.",
       "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
       "image": "images/project3.jpg",
