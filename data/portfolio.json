@@ -46,15 +46,15 @@
     },
     {
       "title": "TO DO LIST APPS",
-      "description": "A JavaScript-powered student record management tool for adding, viewing, searching, and organizing student information in a structured layout.",
+      "description": "A responsive task-management web app that allows users to add, check off, and organize their daily tasks to stay productive.",
       "technologies": ["PHP 8 & PDO", "PostgreSQL", "HTML5", "CSS3"],
       "image": "images/project2.jpg",
       "imageAlt": "Student Records CRUD Viewer interface",
       "link": "#"
     },
     {
-      "title": "",
-      "description": "A responsive, JSON-driven personal portfolio built with HTML, CSS, and JavaScript featuring dynamic content rendering, search and filter controls, and dark/light mode support.",
+      "title": "EVENT LANDING PAGE",
+      "description": "A visually engaging, mobile-friendly webpage designed to showcase event details, highlight speakers or schedules, and drive attendee registrations.",
       "technologies": ["Cisco Packet Tracer", "Routing & VLANs"],
       "image": "images/project3.jpg",
       "imageAlt": "Cisco Packet Tracer network diagram",
