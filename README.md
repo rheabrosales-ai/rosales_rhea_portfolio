@@ -1,6 +1,6 @@
 # JSON-Driven Personal Portfolio Website
 
-**Author:** Rhea Bajao Rosales — Section: AIRBR1
+**Author:** Rhea Bajao Rosales — Section: AIBR1
 **Course:** IT 110 – Final Project
 
 - **Repository:** https://github.com/rheabrosales-ai/rosales_rhea_portfolio.git
@@ -13,7 +13,7 @@ A personal portfolio website that presents my profile, skills, projects, educati
 
 ## Technologies
 
-- HTML5 (semantic elements: `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`)
+- HTML5 (semantic elements: `header`, `nav`, `main`, `section`, `article`, `footer`)
 - CSS3 (Flexbox, CSS Grid, custom properties, media queries)
 - Vanilla JavaScript (ES6+, `fetch`, `async/await`, DOM methods)
 - JSON (static data file)
@@ -24,7 +24,7 @@ A personal portfolio website that presents my profile, skills, projects, educati
 **Core (data-driven)**
 - Loads all content from `data/portfolio.json` using `fetch()`
 - Checks `response.ok` before parsing, uses `try/catch` for errors
-- Loading spinner while data is retrieved; readable error message with a "Try again" button if loading fails
+- Loading message while data is retrieved; readable error message with a "Retry" button if loading fails
 - Skills, projects, education, social links, interests, and about paragraphs are rendered from arrays with `forEach` / `map`
 - Adding a new object to any array in the JSON shows it on the site after refresh — no HTML or JS changes needed
 
