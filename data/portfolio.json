@@ -42,7 +42,7 @@
       "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project1.jpg",
       "imageAlt": "Screenshot of the Calculator app with number buttons and a display",
-      "link": "#"
+      "link": "https://github.com/rheabrosales-ai/Calculator.git"
     },
     {
       "title": "TO DO LIST APPS",
@@ -50,7 +50,7 @@
       "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project2.jpg",
       "imageAlt": "Screenshot of the To Do List app showing a list of task",
-      "link": "#"
+      "link": "https://github.com/rheabrosales-ai/todo-list.git"
     },
     {
       "title": "EVENT LANDING PAGE",
@@ -58,7 +58,7 @@
       "technologies":  ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project3.jpg",
       "imageAlt": "Screenshot of the Event Landing Page with event details",
-      "link": "#"
+      "link": "https://github.com/rheabrosales-ai/event-landing-page.git"
     }
   ],
   "education": [
