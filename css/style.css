@@ -62,8 +62,8 @@ a {
 
 [hidden] {
     display: none !important;
-}   
-   
+}
+
 .section {
     padding: 56px 0;
     border-bottom: 1px solid var(--border);
@@ -555,4 +555,24 @@ a {
         justify-content: center;
     }
 }
-S
+
+/* ---------- 12. Accessibility: Focus & Skip Link ---------- */
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 200;
+    padding: 8px 14px;
+    background-color: var(--accent);
+    color: #0f172a;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+}
