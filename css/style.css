@@ -60,6 +60,10 @@ a {
     margin: 0 auto;
 }
 
+[hidden] {
+    display: none !important;
+}   
+   
 .section {
     padding: 56px 0;
     border-bottom: 1px solid var(--border);
