@@ -41,7 +41,7 @@
       "description": "A beginner-friendly calculator built with HTML, CSS, and JavaScript that handles basic arithmetic operations with a clean, easy-to-use interface.",
       "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project1.jpg",
-      "imageAlt": "Screenshot of Dynamic Personal Portfolio Website",
+      "imageAlt": "Screenshot of the Calculator app with number buttons and a display",
       "link": "#"
     },
     {
@@ -49,7 +49,7 @@
       "description": "A responsive task-management web app that allows users to add, check off, and organize their daily tasks to stay productive.",
       "technologies": ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project2.jpg",
-      "imageAlt": "Student Records CRUD Viewer interface",
+      "imageAlt": "Screenshot of the To Do List app showing a list of task",
       "link": "#"
     },
     {
@@ -57,7 +57,7 @@
       "description": "A visually engaging, mobile-friendly webpage designed to showcase event details, highlight speakers or schedules, and drive attendee registrations.",
       "technologies":  ["HTML5", "CSS3", "JavaScript"],
       "image": "images/project3.jpg",
-      "imageAlt": "Cisco Packet Tracer network diagram",
+      "imageAlt": "Screenshot of the Event Landing Page with event details",
       "link": "#"
     }
   ],
