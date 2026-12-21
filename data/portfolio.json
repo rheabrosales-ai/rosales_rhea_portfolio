@@ -63,7 +63,7 @@
     },
     {
       "title": "PERSONAL BLOG",
-      "description": "A simple blog layout with posts and a responsive design.",
+      "description": "Discipline, teamwork, and service: what ROTC has taught me so far.",
       "technologies": ["HTML5", "CSS3", "React"],
       "image": "images/project4.jpg",
       "imageAlt": "Screenshot of the personal blog",
