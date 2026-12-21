@@ -60,7 +60,15 @@
       "image": "images/project3.jpg",
       "imageAlt": "Screenshot of the Event Landing Page with event details",
       "link": "https://github.com/rheabrosales-ai/event-landing-page.git"
-    }
+    },
+    {
+      "title": "PERSONAL BLOG"
+      "description": "A simple blog layout with posts and a responsive design."
+      "technologies": ["HTML5", "CSS3", "React"],
+      "image": "images/project4.jpg",
+      "imageAlt": "Screenshot of the personal blog",
+      "link": "https://github.com/rheabrosales-ai/blog.git"
+    }  
   ],
   "education": [
     {
