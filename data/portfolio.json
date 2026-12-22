@@ -45,6 +45,14 @@
       "imageAlt": "Screenshot of the Calculator app with number buttons and a display",
       "link": "https://github.com/rheabrosales-ai/Calculator.git"
     },
+     {
+      "title": "CALCULATOR",
+      "description": "A beginner-friendly calculator built with HTML, CSS, and JavaScript that handles basic arithmetic operations with a clean, easy-to-use interface.",
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the Calculator app with number buttons and a display",
+      "link": "https://github.com/rheabrosales-ai/Calculator.git"
+    },
     {
       "title": "TO DO LIST APPS",
       "description": "A responsive task-management web app that allows users to add, check off, and organize their daily tasks to stay productive.",
